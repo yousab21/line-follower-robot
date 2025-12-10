@@ -17,14 +17,11 @@ A simple embedded-systems project that uses infrared (IR) sensors and a microcon
 
 - 1x Microcontroller (Arduino Uno, Nano, ESP32, etc.)  
 - 2x DC motors with motor driver (L298N, L293D, or equivalent)  
-- 2–3 IR line sensors (TCRT5000 modules or array)  
+- 2x IR line sensors (TCRT5000 modules or array)  
 - Robot chassis with wheels  
 - Battery pack  
 - Connecting wires  
 
-Optional:
-- Switch for powering the robot  
-- LED indicators for debugging
 
 ---
 
