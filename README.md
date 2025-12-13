@@ -15,9 +15,9 @@ A simple embedded-systems project that uses infrared (IR) sensors and a microcon
 
 ## Hardware Requirements
 
-- 1x Microcontroller (Arduino Uno, Nano, ESP32, etc.)  
-- 2x DC motors with motor driver (L298N, L293D, or equivalent)  
-- 2x IR line sensors (TCRT5000 modules or array)  
+- 1x Microcontroller (Arduino Uno)  
+- 2x DC motors with motor driver
+- 3x IR line sensors   
 - Robot chassis with wheels  
 - Battery pack  
 - Connecting wires  
@@ -34,6 +34,6 @@ A simple embedded-systems project that uses infrared (IR) sensors and a microcon
 2. The microcontroller reads these signals and decides how to steer:  
    - Line under left sensor → turn left  
    - Line under right sensor → turn right  
-   - Line under both → go straight  
+   - Line under middle sensor → go straight 
 
 3. The motor driver receives control signals to adjust wheel speeds accordingly.
